@@ -1,35 +1,75 @@
 <!DOCTYPE html>
-<html>
+<html lang="tr">
   <head>
-    <!-- 
-      html-1. CSS dosyanızı linkleyin
-      html-2. 'Poller One' karakter setini google fonts'dan ekleyin.
-    -->
-
-    <meta charset="UTF-8" />
-    <title>Star Wars Characters</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta charset="UTF-8"/>
+    <link rel="stylesheet" href="index.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <title>Peri Bacaları Tanıtımı</title>
   </head>
-
-  <body>
-    <!-- 
-      Burada değişiklik yapmayın
-    -->
-    <h1>Star Wars Characters</h1>
-    <section class="gallery-section">
-      <div class="image-card">
-        <img src="./assets-1/c-3po.jpg" />
-        <h2>C-3PO</h2>
-      </div>
-      <div class="image-card">
-        <img src="./assets-1/Chewbacca.png" />
-        <h2>Chewbacca</h2>
-      </div>
-      <div class="image-card">
-        <img src="./assets-1/R2-D2_Droid.png" />
-        <h2>R2-D2</h2>
+   <body>
+    <header class="container">
+      <nav>
+        <a href="gezinizi_planlayin.html">Gezinizi Planlayın</a>
+        <a href="bilgi_edinin.html">Bilgi edinin</a>
+        <a href="karsilastirin.html">Karşılaştırın</a>
+      </nav>
+    </header>
+    <section class="main-section container">
+      <img src="https://materials.cdn.workintech.com.tr/projects/fullstack/css-rules-cappadocia/assets/header_img.jpg" alt="Peri Bacaları"/>
+      <div class="main-content">
+        <h1>Peri Bacaları Tanıtımı</h1>
+        <p>Peri Bacaları Tanıtımı Gelin ve Nevşehir'in gizli güzelliklerini keşfedin.</p>
+        <p>Sürekli açık. Ziyaret için rezervasyona gerek yoktur.</p>
       </div>
     </section>
-  </body>
+ 
+    <section class="info-section container">
+      <p>
+        Sadece ülkemizin değil, dünyanın en gizemli yerlerinden biri olan
+        Kapadokya'yı gezerken derin bir merak duyduğunuzu biliyoruz. 'Peri bacaları
+        nasıl oluştu, insanlar peri bacalarının içlerini ustalıkla nasıl oydu, bu
+        yeraltı şehirlerini kimler yaptı, o kadar insan yerin altında nasıl yaşadı'
+        diye binlerce soru geliyor gezginin aklına.
+      </p>
+      <p>
+        Peri bacaları oluşumunun bilimsel açıklaması olmasına rağmen mistik
+        havasının da şöyle düşündürdüğü biliyoruz; 'Kapadokya eskiden perilerin
+        cenneti miydi, yoksa doğa bir mucize mi göstermek istedi!'
+      </p>
+    </section>
+    <section class="features-section container">
+      <div class="features-card">
+        <img
+          src="https://materials.cdn.workintech.com.tr/projects/fullstack/css-rules-cappadocia/assets/hot-air-balloon.svg" alt="Sıcak Hava Balonu"/>
+        <p>
+          Kapadokya denilince akla ilk gelen şeylerden birisi de şüphesiz sıcak hava
+          balonları ile yapılan turlar. Her sabah gün doğumundan önce yüzlerce sıcak
+          hava balonlarından oluşan konvoy ile Kapadokya'nın eşsiz güzellikteki
+          manzaralarını havadan izlemek katılımcılar için gerçekten
+          <span class="emphasize">olağanüstü ve rüya gibi bir deneyim.</span>
+        </p>
+      </div>
+      <div class="features-card">
+        <img src="https://materials.cdn.workintech.com.tr/projects/fullstack/css-rules-cappadocia/assets/atv.svg" alt="ATV Turu"/>
+        <p>
+          ATV turları, Kapadokya'yı gezmenin heyecan verici, eğlenceli ve farklı bir
+          yoludur. Bölgenin eşsiz ve muhteşem vadileri,
+          <span class="emphasize">dünyanın en iyi ATV turlarından birini</span>
+          deneyimlemenize fırsat verir. ATV turlarının herkes için uygun bir aktivite
+          olduğunu söylemeliyiz.
+        </p>
+      </div>
+    </section>
+    <footer>
+      <img src="https://materials.cdn.workintech.com.tr/projects/fullstack/css-rules-cappadocia/assets/footer_img.jpg" alt="Kapadokya Manzara"/>
+      <nav class="container">
+        <a href="gezinizi_planlayin.html">Gezinizi Planlayın</a>
+        <a href="bilgi_edinin.html">Bilgi edinin</a>
+        <a href="karsilatirin.html">Karşılaştırın</a>
+       </nav>
+      </footer>
+    
+   </body>
 </html>
